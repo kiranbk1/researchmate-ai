@@ -1,0 +1,14 @@
+[
+  {
+    "chunk_id": "646b36ef-f7f4-48bf-890e-e70873e5b74c_c1",
+    "paper_id": "646b36ef-f7f4-48bf-890e-e70873e5b74c",
+    "page_number": 1,
+    "text": "Title: Deep Residual Learning for Image Recognition Abstract: Deeper neural networks are more difficult to train. We present a residual learning framework to ease th Methodology: We evaluate our residual networks on the ImageNet 2012 classification dataset. Our extremely de"
+  },
+  {
+    "chunk_id": "646b36ef-f7f4-48bf-890e-e70873e5b74c_c2",
+    "paper_id": "646b36ef-f7f4-48bf-890e-e70873e5b74c",
+    "page_number": 2,
+    "text": "Page 2 - Architectural Specifications Our baseline models are largely inspired by the VGG nets philosophy. The convolutional layers mostly have 3x3 The model uses batch normalization immediately after each convolution and before activation."
+  }
+]

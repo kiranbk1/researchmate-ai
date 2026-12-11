@@ -1,0 +1,18 @@
+[
+  {
+    "chunk_id": "6f5919af-3506-4f89-b988-3abe668c35ba_c1",
+    "paper_id": "6f5919af-3506-4f89-b988-3abe668c35ba",
+    "page_number": 1,
+    "text": "When deeper networks are able to start converging, a degradation problem has been exposed: with the network depth increasing, accuracy gets saturated and then degrades rapidly. Unexpectedly, such degradation is not caused by overfitting, and adding more layers to a suitably deep model leads to higher training error.",
+    "section_heading": null,
+    "parent_context": "When deeper networks are able to start converging, a degradation problem has been exposed: with\nthe network depth increasing, accuracy gets saturated and then degrades rapidly. Unexpectedly, such\ndegradation is not caused by overfitting, and adding more layers to a suitably deep model leads to\nhigher training error."
+  },
+  {
+    "chunk_id": "6f5919af-3506-4f89-b988-3abe668c35ba_c2",
+    "paper_id": "6f5919af-3506-4f89-b988-3abe668c35ba",
+    "page_number": 2,
+    "text": "In this paper, we address the degradation problem by introducing a deep residual learning framework. Instead of hoping each few stacked layers directly fit a desired underlying mapping, we explicitly let these layers fit a residual mapping.",
+    "section_heading": null,
+    "parent_context": "In this paper, we address the degradation problem by introducing a deep residual learning framework.\nInstead of hoping each few stacked layers directly fit a desired underlying mapping, we explicitly let\nthese layers fit a residual mapping."
+  }
+]
